@@ -1,0 +1,12 @@
+src/
+.storybook/
+**/*.stories.tsx
+**/*.test.tsx
+tsup.config.ts
+tsconfig.json
+.eslintrc.js
+.prettierrc
+vitest.config.ts
+coverage/
+storybook-static/
+.github/
